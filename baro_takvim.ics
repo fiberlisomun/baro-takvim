@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:İstanbul Barosu Etkinlikleri
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
-UID:2c80bc9c-0ff0-4837-bac5-dfb7a4f1dec8-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:9cb4cf8a-9fef-4cd8-9412-1d547551ca44-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261106T100000Z
 DTEND:20261106T120000Z
 SUMMARY:TİCARİ REKLAMLARA YÖNELİK SON UYUM KURALLARI DEĞERLENDİRME PANELİ
@@ -16,8 +16,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/ticari-reklamlara-yonelik-son-uyum
 LOCATION:Av. Orhan Adli Apaydın Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:2719a641-8b9e-453c-b2e5-d527fe0c831e-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:7e299876-0ac4-417c-9087-2e57cb2d0313-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261112T150000Z
 DTEND:20261112T170000Z
 SUMMARY:SERMAYE PİYASASI MEVZUATI KAPSAMINDA YATIRIM FONLARINDA GÜNCEL GELİŞMELER
@@ -26,8 +26,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/sermaye-piyasasi-mevzuati-kapsamin
 LOCATION:Av. Orhan Adli Apaydın Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:6f9f8707-cf9f-4605-95a7-9ad6c053aa6a-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:4eb4bf75-d637-4486-8152-5a76c97a741e-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261113T070000Z
 DTEND:20261113T090000Z
 SUMMARY:REKABET HUKUKUNDA İDARİ PARA CEZALARI
@@ -36,8 +36,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/rekabet-hukukunda-idari-para-cezal
 LOCATION:Zoom Üzerinden Çevrimiçi
 END:VEVENT
 BEGIN:VEVENT
-UID:e3d3fbef-70f0-47f1-b114-5aec85c35971-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:37b9c1a5-b042-4041-baf4-a5d49aa92eae-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261114T060000Z
 DTEND:20261114T080000Z
 SUMMARY:TÜKETİCİ HUKUKU TEMEL EĞİTİMİ
@@ -46,8 +46,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/tuketici-hukuku-temel-egitimi-1
 LOCATION:Zoom Üzerinden Çevrimiçi
 END:VEVENT
 BEGIN:VEVENT
-UID:e3d3fbef-70f0-47f1-b114-5aec85c35971-gun1@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:37b9c1a5-b042-4041-baf4-a5d49aa92eae-gun1@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261115T060000Z
 DTEND:20261115T080000Z
 SUMMARY:TÜKETİCİ HUKUKU TEMEL EĞİTİMİ
@@ -56,8 +56,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/tuketici-hukuku-temel-egitimi-1
 LOCATION:Zoom Üzerinden Çevrimiçi
 END:VEVENT
 BEGIN:VEVENT
-UID:42425745-1695-4f24-b8d1-25abdfd0a9c9-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:c432f1d7-e6e7-404b-8892-b074148a9ebd-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261114T090000Z
 DTEND:20261114T110000Z
 SUMMARY:İSTANBUL MODERN SANAT MÜZESİ SEMİHA BERKSOY SERGİSİ
@@ -66,8 +66,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/istanbul-modern-sanat-muzesi-semih
 LOCATION:İstanbul Modern SAnat Müzesi
 END:VEVENT
 BEGIN:VEVENT
-UID:79adf172-5eb0-4e0a-8220-580f050d211f-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:5570da55-7f99-46fd-a3ca-3ec485a1d644-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261119T160000Z
 DTEND:20261119T180000Z
 SUMMARY:GÖÇ SORUNUNDAN İFADE ÖZGÜRLÜĞÜNE
@@ -76,8 +76,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/goc-sorunundan-ifade-ozgurlugune
 LOCATION:İstanbul Barosu 6. Kat Toplantı Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:4bc4404b-eb17-4d61-b9a8-e3d8484cfc2f-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:ed73310c-79b1-4b4a-9c74-8127ad2660bf-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261119T163000Z
 DTEND:20261119T183000Z
 SUMMARY:HUKUK VE EDEBİYAT TEMALI KİTAP DEĞERLENDİRME ETKİNLİĞİ
@@ -86,8 +86,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/hukuk-ve-edebiyat-temali-kitap-deg
 LOCATION:İstanbul Barosu CMK Binası 1.Kat
 END:VEVENT
 BEGIN:VEVENT
-UID:5a308109-402f-4b09-bab5-64ae320e1f96-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:f636c78e-02b0-47e6-8e7d-4ed7a32dbce1-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261120T160000Z
 DTEND:20261120T180000Z
 SUMMARY:SİGORTA HUKUKUNDA BEDENSEL ZARARLARIN TAZMİNİ
@@ -96,8 +96,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/sigorta-hukukunda-bedensel-zararla
 LOCATION:İstanbul Barosu Kültür Merkezi
 END:VEVENT
 BEGIN:VEVENT
-UID:e154e869-24d7-41a1-ba13-dff6243bdd27-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:1796cfb3-ebd7-4296-a81a-fe3663cb1279-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261121T064500Z
 DTEND:20261121T084500Z
 SUMMARY:REKABET HUKUKU TEMEL EĞİTİMİ
@@ -106,8 +106,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/rekabet-hukuku-temel-egitimi
 LOCATION:Zoom üzerinden Çevrimiçi
 END:VEVENT
 BEGIN:VEVENT
-UID:e154e869-24d7-41a1-ba13-dff6243bdd27-gun1@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:1796cfb3-ebd7-4296-a81a-fe3663cb1279-gun1@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261122T064500Z
 DTEND:20261122T084500Z
 SUMMARY:REKABET HUKUKU TEMEL EĞİTİMİ
@@ -116,8 +116,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/rekabet-hukuku-temel-egitimi
 LOCATION:Zoom üzerinden Çevrimiçi
 END:VEVENT
 BEGIN:VEVENT
-UID:431cbb6e-0454-4231-8019-8b009d21962f-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:2e98cb1b-50b8-4f44-9c9a-f3d3c344bc26-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261122T100000Z
 DTEND:20261122T120000Z
 SUMMARY:15. DÖNEM RESİM KURSLARI 22 KASIM 2026 TARİHİNDE BAŞLIYOR
@@ -126,8 +126,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/15-donem-resim-kurslari-22-kasim-2
 LOCATION:Baro Kültür Merkezi
 END:VEVENT
 BEGIN:VEVENT
-UID:ffffee4e-77ee-42ea-828e-66d4ddb1097a-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:3c59861b-fb74-4ef5-8ed2-93c87612e592-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261123T160000Z
 DTEND:20261123T180000Z
 SUMMARY:20 KASIM DÜNYA ÇOCUK HAKLARI GÜNÜNDE ÇOCUK HAKLARINI BİRLİKTE DÜŞÜNMEK
@@ -136,8 +136,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/20-kasim-dunya-cocuk-haklari-gunun
 LOCATION:İstanbul BArosu 6. Kat Toplantı Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:9f4965b6-8ce0-4a92-9953-3cab93bfebf2-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:2572e5bd-ff45-4700-886e-4aae5e3825a3-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261124T070000Z
 DTEND:20261124T090000Z
 SUMMARY:PROF. DR. M. İLHAN ULUSAN ONURUNA MEDENİ HUKUK SEMPOZYUMU
@@ -146,8 +146,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/prof-dr-m-ilhan-ulusan-onuruna-med
 LOCATION:İstanbul Kültür Üniversitesi BAhçelievler Yerleşkesi Şirinevler Binası Hukuk Fakültesi 6. Kat İkiz Salon
 END:VEVENT
 BEGIN:VEVENT
-UID:8f97ec68-63aa-4af8-98b6-f410535a2a66-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:aa8f70cc-0143-42ee-9216-0cbd0452129d-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261124T160000Z
 DTEND:20261124T180000Z
 SUMMARY:GENÇ YOKSULLUĞU FORUMU
@@ -156,8 +156,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/genc-yoksullugu-forumu
 LOCATION:İstanbul Barosu Galata Kültür Merkezi
 END:VEVENT
 BEGIN:VEVENT
-UID:e532ddb3-e717-4a30-9fd5-84eac80724c8-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:debab568-1bcf-4baf-b835-102afbebb1fe-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261126T130000Z
 DTEND:20261126T150000Z
 SUMMARY:ADİ ORTAKLIK TASFİYESİ
@@ -166,8 +166,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/adi-ortaklik-tasfiyesi
 LOCATION:İstanbul Barosu 6. Kat Toplantı Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:63cd4a41-97d1-4d68-8973-3a630650233c-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:445a333d-624e-485e-98f7-948e883b3ac3-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261126T210000Z
 DTEND:20261126T230000Z
 SUMMARY:MISIR GEZİSİ
@@ -175,8 +175,8 @@ DESCRIPTION:Detaylar için tıklayın: https://istanbulbarosu.org.tr/etkinlikler
 URL:https://istanbulbarosu.org.tr/etkinlikler/misir-gezisi
 END:VEVENT
 BEGIN:VEVENT
-UID:04fdf054-8e70-4b71-a311-c322f495a205-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:54933b31-6940-42e3-9f6a-b95117ae8232-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261127T120000Z
 DTEND:20261127T140000Z
 SUMMARY:DENİZ HUKUKU UZMANI ÜSTATLARA SAYGI
@@ -185,8 +185,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/deniz-hukuku-uzmani-ustatlara-sayg
 LOCATION:Av. Orhan Adli Apaydın Toplantı Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:7e9ee2f6-1365-4335-b088-81f4ba229690-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:4b642e69-bd37-4df1-8093-68ba7c418b88-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261127T160000Z
 DTEND:20261127T180000Z
 SUMMARY:KADININ SESİ: DEYİŞLER\, TÜRKÜLER VE ŞARKILARLA
@@ -195,12 +195,22 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/kadinin-sesi-deyisler-turkuler-ve-
 LOCATION:İStanbul Barosu 6. KAt (Teras)
 END:VEVENT
 BEGIN:VEVENT
-UID:f3bcc290-cdf1-4979-ae5a-ff6e8775f01d-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261128T071729Z
+UID:12d53d53-a435-4455-aeda-948497c79283-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
 DTSTART:20261128T170000Z
 DTEND:20261128T190000Z
 SUMMARY:GÖSTERİ: CÜBBESİZLER
 DESCRIPTION:Detaylar için tıklayın: https://istanbulbarosu.org.tr/etkinlikler/gosteri-cubbesizler
 URL:https://istanbulbarosu.org.tr/etkinlikler/gosteri-cubbesizler
+END:VEVENT
+BEGIN:VEVENT
+UID:2ee8b65a-fe03-435d-a632-969f06802484-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261129T065055Z
+DTSTART:20261129T090000Z
+DTEND:20261129T130000Z
+SUMMARY:TIP VE HUKUK BİR ARADA MALPRAKTİS KONGRESİ
+DESCRIPTION:✅ Sistem Taraması: 1 Günlük | Saat: 12:00-16:00\nDetaylar için tıklayın: https://istanbulbarosu.org.tr/etkinlikler/tip-ve-hukuk-bir-arada-malpraktis-kongresi
+URL:https://istanbulbarosu.org.tr/etkinlikler/tip-ve-hukuk-bir-arada-malpraktis-kongresi
+LOCATION:Üsküdar Bağlarbaşı Kültür Merkezi
 END:VEVENT
 END:VCALENDAR
