@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:İstanbul Barosu Etkinlikleri
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
-UID:ff5c185a-b4ba-4eec-bbe3-e03004ec19be-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:b2cf7a8b-8471-4b93-b256-c715779d23ef-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261201T063000Z
 DTEND:20261201T083000Z
 SUMMARY:TÜRK KANUNU MEDENİSİ VE CUMHURİYET PANELİ
@@ -16,8 +16,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/turk-kanunu-medenisi-ve-cumhuriyet
 LOCATION:İstanbul Üniversitesi Hukuk Fakültesi Ahmet Cevdet Paşa Temel Hukuk Bilimleri Kitaplığı
 END:VEVENT
 BEGIN:VEVENT
-UID:e64ae377-1930-40f8-b471-5b10998344d6-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:85a9f1d3-f289-4e19-9df6-f328b16c49a3-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261205T064500Z
 DTEND:20261205T084500Z
 SUMMARY:TEMEL REKLAM HUKUKU EĞİTİMİ
@@ -26,8 +26,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/temel-reklam-hukuku-egitimi
 LOCATION:İstanbul Barosu Av. Orhan Adli Apaydın Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:e54a859d-1579-4ef2-9b14-52214a7bcd65-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:dd6d032e-bc9a-4747-92ca-b4873c94bd88-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261205T103000Z
 DTEND:20261205T123000Z
 SUMMARY:SİVİL HAVACILIKTA VE SINIR KAPILARINDA ÖZEL STATÜLÜ YOLCULAR: HUKUKİ REJİM\, YARGI DENETİMİ VE UYGULAMA SORUNLARI
@@ -36,8 +36,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/sivil-havacilikta-ve-sinir-kapilar
 LOCATION:İstanbul Barosu 6. Kat Toplantı Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:5ad019f6-8aee-4c8f-808a-ac146242e7c2-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:bf04e5ae-abec-4940-b034-af5c71a6912b-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261206T070000Z
 DTEND:20261206T090000Z
 SUMMARY:SPOR HUKUKU SERTİFİKA PROGRAMI
@@ -46,8 +46,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/spor-hukuku-sertifika-programi
 LOCATION:Av. Orhan Adli Apaydın Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:87dbfb49-fa84-4460-b81e-f62e9217f2ac-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:d7ee4f6e-793f-44f9-9fa4-b16e2fccc84d-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261212T070000Z
 DTEND:20261212T090000Z
 SUMMARY:KABULÜNÜN 50. YIL DÖNÜMÜNDE DENİZ ALACAKLARINA KARŞI MESULİYETİN SINIRLANMASI HAKKINDA MİLLETLERARASI SÖZLEŞME’YE (LLMC) İLİŞKİN BAZI GÜNCEL DEĞERLENDİRMELER
@@ -56,8 +56,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/kabulunun-50-yil-donumunde-deniz-a
 LOCATION:İMEAK Deniz Ticaret Odası Meclis Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:74d352c1-9a02-474a-acf1-f2f822e20c3c-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:a4ad608b-398f-42fe-9bcb-caaeb7a1711f-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261212T120000Z
 DTEND:20261212T140000Z
 SUMMARY:GÜNCEL SORUNLAR KARŞISINDA İNSAN HAKLARI
@@ -66,8 +66,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/guncel-sorunlar-karsisinda-insan-h
 LOCATION:İStanbul Barosu CMK 1.Kat
 END:VEVENT
 BEGIN:VEVENT
-UID:d9be3a9e-0d13-4d51-a69e-2806328ae409-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:c0318426-0578-4abd-a434-b0010cec597f-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261213T070000Z
 DTEND:20261213T090000Z
 SUMMARY:HFSK KAHVALTI BULUŞMASI VE GENEL ÜYE TOPLANTISI
@@ -76,8 +76,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/hfsk-kahvalti-bulusmasi-ve-genel-u
 LOCATION:Fenerbahçe Khalkedon
 END:VEVENT
 BEGIN:VEVENT
-UID:88ef3675-8771-422e-984f-8727ba08a111-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:e64af706-a003-4222-9d90-663622d37820-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261215T163000Z
 DTEND:20261215T183000Z
 SUMMARY:AVUKAT YAZAR SÖYLEŞİLERİ
@@ -86,8 +86,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/avukat-yazar-soylesileri-2
 LOCATION:İstanbul Barosu 6. Kat Toplantı Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:d425d1dd-4008-4c9a-8ef4-a66dd5fa9f12-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:782b7cde-7a98-4cca-ba94-eacf6360c170-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261216T150000Z
 DTEND:20261216T170000Z
 SUMMARY:KENTSEL DÖNÜŞÜM UYGULAMALARINDA KAT MÜLKİYETİ HUKUKUNUN YERİ VE ÖNEMİ
@@ -96,8 +96,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/kentsel-donusum-uygulamalarinda-ka
 LOCATION:Av. Orhan Adli Apaydın Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:b1b70947-0455-4b28-9cc7-6b2d36caa9d7-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:62518167-294e-48a8-b256-6489b9e2eb58-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261218T070000Z
 DTEND:20261218T090000Z
 SUMMARY:REKABET HUKUKİ 101
@@ -106,8 +106,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/rekabet-hukuki-101
 LOCATION:Zoom üzerinden Çevrimiçi
 END:VEVENT
 BEGIN:VEVENT
-UID:75cfb742-d766-49b0-b2fa-bf32bea8c40b-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:973c6394-fd69-4636-bfd7-5aeb01e73c36-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261219T160000Z
 DTEND:20261219T180000Z
 SUMMARY:AVUKATLIK MESLEĞİNİN DERİNLİĞİNE YOLCULUK
@@ -116,8 +116,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/avukatlik-mesleginin-derinligine-y
 LOCATION:CMK Servisi 1. Kat Toplantı Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:04cd6b67-49fb-40d8-b44b-9dcec2b5b011-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:2af1ce61-b8e6-4de6-b79c-2082bb873b37-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261221T140000Z
 DTEND:20261221T160000Z
 SUMMARY:TERÖRSÜZ TÜRKİYE SÜRECİNDE TÜRKİYE NEREYE SÜRÜKLENİYOR?
@@ -126,8 +126,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/terorsuz-turkiye-surecinde-turkiye
 LOCATION:İstanbul Barosu 6. Kat Toplantı Salonu
 END:VEVENT
 BEGIN:VEVENT
-UID:58295240-c5f7-4a58-8e20-b125bd05fc16-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:bb0e4354-80b9-44c0-856a-712a7e80cd6a-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261225T090000Z
 DTEND:20261225T110000Z
 SUMMARY:ARSA PAYI KARŞILIĞI İNŞAAT SÖZLEŞMESİNİN TÜKETİCİ İŞLEMİ NİTELİĞİ
@@ -136,8 +136,8 @@ URL:https://istanbulbarosu.org.tr/etkinlikler/arsa-payi-karsiligi-insaat-sozlesm
 LOCATION:Zoom üzerinden Çevrimiçi
 END:VEVENT
 BEGIN:VEVENT
-UID:e99f2b71-0bb2-4e25-9a5c-48abc3d93574-gun0@istanbulbarosu.org.tr
-DTSTAMP:20261217T052553Z
+UID:a71c6976-94c5-4b74-af21-1747e5e54bcf-gun0@istanbulbarosu.org.tr
+DTSTAMP:20261218T045136Z
 DTSTART:20261225T163000Z
 DTEND:20261225T183000Z
 SUMMARY:TÜRKÜLER VE ŞARKILARLA ANADOLU'NUN SESİ
